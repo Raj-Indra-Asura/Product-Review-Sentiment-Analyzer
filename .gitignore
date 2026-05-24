@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Hugging Face model cache (kept local, can be huge)
+.cache/
+
+# Logs (generated on Day 6)
+logs/*.csv
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
